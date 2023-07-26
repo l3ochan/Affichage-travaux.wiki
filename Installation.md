@@ -19,13 +19,15 @@ Importez les modules suivant (chemin d'accès à partir du répertoire télécha
 -----Vous souhaitez utiliser une seulle feuille pour pour l'affichage "par bâtiments"[*](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) -----
 
 Importez
-      - .../Affichagetravaux-main/excel/Affichage/affichage.vba
-      - .../Affichagetravaux-main/excel/Affichage/Multibat.vba
+      
+- .../Affichagetravaux-main/excel/Affichage/affichage.vba   
+- .../Affichagetravaux-main/excel/Affichage/Multibat.vba
 Ce code n'est pas tout à faut au point...
 Passez à l'étape 4 si vous avez choisi cette solution. 
 
 -----Vous souhaitez utiliser une deux feuilles pour pour l'affichage "par bâtiments"[*](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) -----
 Importez
+
       - .../Affichagetravaux-main/excel/Affichage/NoOther_Source/affichage.vba
       - .../Affichagetravaux-main/excel/Affichage/NoOther_Source/Multibat.vba
 Ce code est le plus au point. 
