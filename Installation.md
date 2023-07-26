@@ -5,56 +5,29 @@ Avant toute chose, Ce code est fourni tel quel et pourrait causer des domages su
 
 Téléchargez le code à ce lien en cliquant [ici](https://github.com/l3ochan/Affichagetravaux/archive/refs/heads/main.zip) vous téléchargerez aussi le script de mise à jour ainsi que toutes les déclinaisons du code (feuille séparée ou feuille commune pour stockage/traitement données)
 
-### Installation
+### Installation Excel
 
-1. Ouvrez votre fichier excel.
-2. Ouvrez l'éditeur de code VBA en appuyant sur ALT+F11
-3. Extractez le code et importez le code VBA téléchargé en cliquant sur Fichier/Importer
-Importez les modules suivant (chemin d'accès à partir du répertoire téléchargé)
+1. Ouvrez le fichier template.xlsm
+2. Copiez les données, la feuille de classeur Source affichage tout bâtiments doit être tenue a jour manuellement avec les mêmes données que Planning commun des travaux DDP
+3. Créez vos boutons, sur l'Accueil Affichage, si votre bâtiment est un bâtiment simple (ex Bâtiment Alpha, vous devez assigner ma macro "Boutons_choix_bat" à votre bouton. Si c'est un bâtiment multiple (ex BA qui fait partie du groupe BA-BB) il faut assigner "Multibatbut"
 
-    - .../Affichagetravaux-main/excel/boutons/Boutons control.vba
-    - .../Affichagetravaux-main/excel/map/Boutons (map).vba
-    - .../Affichagetravaux-main/excel/map/UpdateButtonMap.vba
-    - .../Affichagetravaux-main/excel/Affichage/Allzones.vba
+Le code de la feuille excel est désormais opérationnel.
 
------Vous souhaitez utiliser une seulle feuille pour pour l'affichage "par bâtiments"[*](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) -----
+### Installation Bat
 
-Importez
+1. Déplacez le fichier bat dans un endroit sûr sur le PC, il ne doit pas être modifié par un des utilisateurs. 
+2. Clic droit/Editer sur le fichier bat, assurez vous que le nom du fichier est correct à la ligne 7, et à la ligne 14
+3. Assurez vous que le lien direct de téléchargement est correct ligne 9. 
+Pour obtenir un lien direct sur sharepoint, 
+Il faut le lien de base du site du sharepoint (root du site) par exemple `https://yourorganization.sharepoint.com/sites/yourSite`
 
-    - .../Affichagetravaux-main/excel/Affichage/affichage.vba   
-    - .../Affichagetravaux-main/excel/Affichage/Multibat.vba
-Ce code n'est pas tout à faut au point...
-Passez à l'étape 4 si vous avez choisi cette solution. 
+Il faut ensuite le chemin d'accès au fichier, ce sont les dossiers sur lesquels vous devez cliquer à partir de l'endroit ou vous mène le lien que vous avez obtenu précédamment. Ce chemin d'accès ne peut pas contenir d'autres charactères que des caractères ASCII (pas d'accents, de signes appart des shash entre les différents dossiers). Enfin il doit se terminer par le nom_du_fichier.son_extension.
+Exemple : `Documents partages/Reunion de coordination/Test Planning.xlsm`
+Vous mettez les deux à la suite et vous avez votre lien direct: `https://yourorganization.sharepoint.com/sites/yourSite/Documents partages/Reunion de coordination/Test Planning.xlsm`
+Testez le en le collant dans votre barre d'url, le fichier devrait se télécharger sans opération supplémentaire de votre part. Si ce n'est pas le cas, vérifiez votre lien. 
 
------Vous souhaitez utiliser une deux feuilles pour pour l'affichage "par bâtiments"[*](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) -----
+### Installation Execution auto
 
-Importez
+Suivez la procédure décrite dans cette vidéo : https://youtu.be/sT-7s5POptY
 
-    - .../Affichagetravaux-main/excel/Affichage/NoOther_Source/affichage.vba
-    - .../Affichagetravaux-main/excel/Affichage/NoOther_Source/Multibat.vba
-
-Ce code est le plus au point, continuez maintenant avec l'étape 4
-
-
-4. On va maintenant assigner la feuille de source et de destination. 
-Dans les modules Multibat.vba, affichage.vba, Allzones.vba, UpdateButtonMap.vba, et Boutons (map) vous allez devoir changer certaines valeurs pour correspondre à votre feuille de source et de destination. 
-Dans Multibat.vba, affichage.vba et Allzones.vba, vous allez devoir changer les valeurs de `sourceSheet` et `destinationSheet`.
-
-Cherchez une ligne qui ressemble à ceci 
-
-`Set sourceSheet = ThisWorkbook.Sheets("Planning commun des travaux DDP")`
-
-Changez `Planning commun des  travaux DDP` par le nom de votre feuille de source.
-
-Cherchez une ligne qui ressemble à ça, c'est la ligne suivante
-
-`Set destinationSheet = ThisWorkbook.Sheets("Multibat Affichage")`
-
-Changez `Multibat Affichage` par le nom de votre feuille de destination, là ou iront vos données.
-
-Le code de Allzones et Multibat sont prévus pour fonctionner sur une feuille qui ressemble à 
-<img width="979" alt="image" src="https://github.com/l3ochan/Affichagetravaux/assets/81470534/ecde81b4-f11e-46bd-b9a0-c2d045fbc2c6">
-
-
-
-5. Créez vos boutons, vous devez aussi créer un bouton de mise à jour de la carte, des boutons pour désactiver et activer l'interface d'excel, ainsi qu'une 
+Voilà, vous êtes prêt 🥳🥳
