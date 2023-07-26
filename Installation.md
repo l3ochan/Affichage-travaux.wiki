@@ -11,17 +11,17 @@ Téléchargez le code à ce lien en cliquant [ici](https://github.com/l3ochan/Af
 2. Ouvrez l'éditeur de code VBA en appuyant sur ALT+F11
 3. Extractez le code et importez le code VBA téléchargé en cliquant sur Fichier/Importer
 Importez les modules suivant (chemin d'accès à partir du répertoire téléchargé)
-      - .../Affichagetravaux-main/excel/boutons/Boutons control.vba
+      `- .../Affichagetravaux-main/excel/boutons/Boutons control.vba
       - .../Affichagetravaux-main/excel/map/Boutons (map).vba
       - .../Affichagetravaux-main/excel/map/UpdateButtonMap.vba
-      - .../Affichagetravaux-main/excel/Affichage/Allzones.vba
+      - .../Affichagetravaux-main/excel/Affichage/Allzones.vba`
 
 -----Vous souhaitez utiliser une seulle feuille pour pour l'affichage "par bâtiments"[*](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) -----
 
 Importez
       
-- .../Affichagetravaux-main/excel/Affichage/affichage.vba   
-- .../Affichagetravaux-main/excel/Affichage/Multibat.vba
+     `- .../Affichagetravaux-main/excel/Affichage/affichage.vba   
+     - .../Affichagetravaux-main/excel/Affichage/Multibat.vba`
 Ce code n'est pas tout à faut au point...
 Passez à l'étape 4 si vous avez choisi cette solution. 
 
