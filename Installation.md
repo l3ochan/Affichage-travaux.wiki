@@ -55,4 +55,4 @@ Changez `Multibat Affichage` par le nom de votre feuille de destination, là ou 
 Le code de Allzones et Multibat sont prévus pour fonctionner sur une feuille qui ressemble à XXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 
-4. Créez vos boutons, vous devez aussi créer un bouton de mise à jour de la carte, des boutons pour désactiver et activer l'interface d'excel, ainsi qu'une 
+5. Créez vos boutons, vous devez aussi créer un bouton de mise à jour de la carte, des boutons pour désactiver et activer l'interface d'excel, ainsi qu'une 
