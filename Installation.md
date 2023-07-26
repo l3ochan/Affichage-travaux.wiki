@@ -17,6 +17,7 @@ Importez les modules suivant (chemin d'accès à partir du répertoire télécha
       - .../Affichagetravaux-main/excel/Affichage/Allzones.vba
 
 -----Vous souhaitez utiliser une seulle feuille pour pour l'affichage "par bâtiments"[*](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) -----
+
 Importez
       - .../Affichagetravaux-main/excel/Affichage/affichage.vba
       - .../Affichagetravaux-main/excel/Affichage/Multibat.vba
