@@ -46,13 +46,15 @@ Cherchez une ligne qui ressemble à ceci
 
 Changez `Planning commun des  travaux DDP` par le nom de votre feuille de source.
 
-Cherchez une ligne qui ressemble à, c'est la ligne suivante
+Cherchez une ligne qui ressemble à ça, c'est la ligne suivante
 
 `Set destinationSheet = ThisWorkbook.Sheets("Multibat Affichage")`
 
 Changez `Multibat Affichage` par le nom de votre feuille de destination, là ou iront vos données.
 
-Le code de Allzones et Multibat sont prévus pour fonctionner sur une feuille qui ressemble à XXXXXXXXXXXXXXXXXXXXXXXXXXX
+Le code de Allzones et Multibat sont prévus pour fonctionner sur une feuille qui ressemble à 
+<img width="979" alt="image" src="https://github.com/l3ochan/Affichagetravaux/assets/81470534/ecde81b4-f11e-46bd-b9a0-c2d045fbc2c6">
+
 
 
 5. Créez vos boutons, vous devez aussi créer un bouton de mise à jour de la carte, des boutons pour désactiver et activer l'interface d'excel, ainsi qu'une 
