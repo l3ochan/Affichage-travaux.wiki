@@ -1,6 +1,8 @@
 Le code nécessite 2 sources de données auxquelles je vais assigner ici un nom afin de faciliter les choses. Il est très important de tenir à jour ces deux sources puisque si elles ne le sont pas, les données affichées risquent d’être divergentes. 
 Attention, il ne faut pas qu’il y ait de lignes vides au milieu des données, le programme cherche la dernière ligne pleine afin de définir combien de données il a à traiter. 
+
 <img width="403" alt="image" src="https://github.com/l3ochan/Affichagetravaux/assets/81470534/23c68162-a5ae-457a-b4d1-f4b3c5af8c5f">
+
 Ici le programme le traiterai les données que jusqu’à la ligne 613
 
 
