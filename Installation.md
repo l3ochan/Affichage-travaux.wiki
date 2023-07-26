@@ -11,6 +11,7 @@ Téléchargez le code à ce lien en cliquant [ici](https://github.com/l3ochan/Af
 2. Ouvrez l'éditeur de code VBA en appuyant sur ALT+F11
 3. Extractez le code et importez le code VBA téléchargé en cliquant sur Fichier/Importer
 Importez les modules suivant (chemin d'accès à partir du répertoire téléchargé)
+
       `- .../Affichagetravaux-main/excel/boutons/Boutons control.vba
       - .../Affichagetravaux-main/excel/map/Boutons (map).vba
       - .../Affichagetravaux-main/excel/map/UpdateButtonMap.vba
