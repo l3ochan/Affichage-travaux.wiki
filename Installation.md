@@ -11,7 +11,7 @@ Téléchargez le code à ce lien en cliquant [ici](https://github.com/l3ochan/Af
 
 1. Décompressez le .7z contenu dans l'archive téléchargée. Le mot de passe est le même que celui pour retirer les protections sur les cellules de ce même document. Ouvrez ce fichier. 
 2. Copiez les données, la feuille de classeur Source affichage tout bâtiments doit être tenue a jour manuellement avec les mêmes données que Planning commun des travaux DDP
-3. Créez vos boutons, sur l'Accueil Affichage, si votre bâtiment est un bâtiment simple (ex Bâtiment Alpha, vous devez assigner ma macro "Boutons_choix_bat" à votre bouton. Si c'est un bâtiment multiple (ex BA qui fait partie du groupe BA-BB) il faut assigner "Multibatbut"
+3. Créez vos boutons, sur l'Accueil Affichage, si votre bâtiment est un bâtiment simple (ex Bâtiment Alpha), vous devez assigner la macro "Boutons_choix_bat" à votre bouton. Si c'est un bâtiment multiple (ex BA qui fait partie du groupe BA-BB) il faut assigner "Multibatbut"
 
 Le code de la feuille excel est désormais opérationnel.
 
