@@ -5,6 +5,8 @@ Avant toute chose, Ce code est fourni tel quel et pourrait causer des domages su
 
 Téléchargez le code à ce lien en cliquant [ici](https://github.com/l3ochan/Affichagetravaux/archive/refs/heads/main.zip) vous téléchargerez aussi le script de mise à jour ainsi que toutes les déclinaisons du code (feuille séparée ou feuille commune pour stockage/traitement données)
 
+***
+
 ### Installation Excel
 
 1. Ouvrez le fichier template.xlsm
@@ -12,6 +14,8 @@ Téléchargez le code à ce lien en cliquant [ici](https://github.com/l3ochan/Af
 3. Créez vos boutons, sur l'Accueil Affichage, si votre bâtiment est un bâtiment simple (ex Bâtiment Alpha, vous devez assigner ma macro "Boutons_choix_bat" à votre bouton. Si c'est un bâtiment multiple (ex BA qui fait partie du groupe BA-BB) il faut assigner "Multibatbut"
 
 Le code de la feuille excel est désormais opérationnel.
+
+***
 
 ### Installation Bat
 
@@ -25,6 +29,8 @@ Il faut ensuite le chemin d'accès au fichier, ce sont les dossiers sur lesquels
 Exemple : `Documents partages/Reunion de coordination/Test Planning.xlsm`
 Vous mettez les deux à la suite et vous avez votre lien direct: `https://yourorganization.sharepoint.com/sites/yourSite/Documents partages/Reunion de coordination/Test Planning.xlsm`
 Testez le en le collant dans votre barre d'url, le fichier devrait se télécharger sans opération supplémentaire de votre part. Si ce n'est pas le cas, vérifiez votre lien. 
+
+***
 
 ### Installation Execution auto
 
