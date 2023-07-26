@@ -16,14 +16,14 @@ Importez les modules suivant (chemin d'accès à partir du répertoire télécha
       - .../Affichagetravaux-main/excel/map/UpdateButtonMap.vba
       - .../Affichagetravaux-main/excel/Affichage/Allzones.vba
 
------Vous souhaitez utiliser une seulle feuille (copie depuis la feuille principale nécessaire) pour pour l'affichage "par bâtiments"-----
+-----Vous souhaitez utiliser une seulle feuille pour pour l'affichage "par bâtiments"[*](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) -----
 Importez
       - .../Affichagetravaux-main/excel/Affichage/affichage.vba
       - .../Affichagetravaux-main/excel/Affichage/Multibat.vba
 Ce code n'est pas tout à faut au point...
 Passez à l'étape 4 si vous avez choisi cette solution. 
 
------Vous souhaitez utiliser une deux feuilles (Copie necessaire seulmeent pour Allzones, plus d'infos [ici](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) pour pour l'affichage "par bâtiments"-----
+-----Vous souhaitez utiliser une deux feuilles pour pour l'affichage "par bâtiments"[*](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données) -----
 Importez
       - .../Affichagetravaux-main/excel/Affichage/NoOther_Source/affichage.vba
       - .../Affichagetravaux-main/excel/Affichage/NoOther_Source/Multibat.vba
