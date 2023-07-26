@@ -18,9 +18,9 @@ Le code de la feuille excel est désormais opérationnel.
 ***
 
 ### Installation Bat
-
-1. Déplacez le fichier bat dans un endroit sûr sur le PC, il ne doit pas être modifié par un des utilisateurs. 
-2. Clic droit/Editer sur le fichier bat, assurez vous que le nom du fichier est correct à la ligne 7, et à la ligne 14
+Le fichier bat se situe dans .../Affichagetravaux/maj/UpdateAffichage
+1. Déplacez le dossier contenant le bat dans un endroit sûr sur le PC, il ne doit pas être modifié par un des utilisateurs. CE dossier contient en plus du .bat un exécutable qui est nécessaire à la mise a jour du document et qui doit rester dans le même dossier que le .bat
+2. Clic droit/Editer sur le fichier bat, assurez vous que le nom du fichier est correct à la ligne 7, et à la ligne 17
 3. Assurez vous que le lien direct de téléchargement est correct ligne 9. 
 Pour obtenir un lien direct sur sharepoint, 
 Il faut le lien de base du site du sharepoint (root du site) par exemple `https://yourorganization.sharepoint.com/sites/yourSite`
