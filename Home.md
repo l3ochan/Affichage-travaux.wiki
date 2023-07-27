@@ -3,5 +3,3 @@ Bienvenue sur le wiki, ici vous devriez retrouver toutes les informations dont v
 * Pour des informations sur comment installer le code, son installation et comment installer le script de mise a jour [ici](https://github.com/l3ochan/Affichagetravaux/wiki/Installation)
 * Pour des informations sur comment utiliser l'affichage, rendez vous [ici](https://github.com/l3ochan/Affichagetravaux/wiki/Utilisation-de-l'affichage)
 * Pour des informations sur comment ajouter des données à l'affichage [ici](https://github.com/l3ochan/Affichagetravaux/wiki/Mise-à-jour-des-données)
-
-## FAQ
