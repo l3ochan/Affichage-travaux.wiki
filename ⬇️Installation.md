@@ -34,7 +34,7 @@ Pour son exécution automatique, il faut importer la tâche `Maj planning.xml` d
 ***
 ### 🍵Installation Caffeine
 
-Ce programme est livré avec le logiciel Caffeine qui permet de simuler des appuis de touches toutes les minutes afin d'empêcher le pc qui sert à l'affichage de se mettre en veille. Pour l'installer il vous suffit de mettre le dossier le contenant dans un endroit sur (le programme est dans le même dossier que le .bat, il faut le laisser dans ce même dossier). Pour le démarrer automatiquement en même temps que l'ordinateur il faudra importer la tâche `caffeine.xml` dans le planificateur de tâches et mettre le déclencheur "A l'ouverture de la session". Voir [🤖Installation exécution auto](https://github.com/l3ochan/Affichagetravaux/wiki/Installation#installation-ex%C3%A9cution-auto) pour plus d'infos.
+Ce programme est livré avec le logiciel Caffeine qui permet de simuler des appuis de touches toutes les minutes afin d'empêcher le pc qui sert à l'affichage de se mettre en veille ou de se verrouiller. Pour l'installer il vous suffit de mettre le dossier le contenant dans un endroit sur (le programme est dans le même dossier que le .bat, il faut le laisser dans ce même dossier). Pour le démarrer automatiquement en même temps que l'ordinateur il faudra importer la tâche `caffeine.xml` dans le planificateur de tâches et mettre le déclencheur "A l'ouverture de la session". Voir [🤖Installation exécution auto](https://github.com/l3ochan/Affichagetravaux/wiki/Installation#installation-ex%C3%A9cution-auto) pour plus d'infos.
 
 ***
 
