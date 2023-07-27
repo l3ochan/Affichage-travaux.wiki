@@ -29,12 +29,12 @@ Il faut ensuite le chemin d'accès au fichier, ce sont les dossiers sur lesquels
 Exemple : `Documents partages/Reunion de coordination/Test Planning.xlsm`
 Vous mettez les deux à la suite et vous avez votre lien direct: `https://yourorganization.sharepoint.com/sites/yourSite/Documents partages/Reunion de coordination/Test Planning.xlsm`
 Testez le en le collant dans votre barre d'url, le fichier devrait se télécharger sans opération supplémentaire de votre part. Si ce n'est pas le cas, vérifiez votre lien. 
-Pour son exécution automatique, il faut importer la tâche `Maj planning.xml` dans le planificateur de tâches Windows. Voir rebrique [🤖Installation Exécution auto](### Installation Exécution auto)
+Pour son exécution automatique, il faut importer la tâche `Maj planning.xml` dans le planificateur de tâches Windows. Voir rebrique [🤖Installation Exécution auto](https://github.com/l3ochan/Affichagetravaux/wiki/Installation#installation-ex%C3%A9cution-auto)
 
 ***
 ### 🍵Installation Caffeine
 
-Ce programme est livré avec le logiciel Caffeine qui permet de simuler des appuis de touches toutes les minutes afin d'empêcher le pc qui sert à l'affichage de se mettre en veille. Pour l'installer il vous suffit de mettre le dossier le contenant dans un endroit sur (le programme est dans le même dossier que le .bat, il faut le laisser dans ce même dossier). Pour le démarrer automatiquement en même temps que l'ordinateur il faudra importer la tâche `caffeine.xml` dans le planificateur de tâches et mettre le déclencheur "A l'ouverture de la session". Voir [🤖Installation exécution auto](### Installation Exécution auto) pour plus d'infos.
+Ce programme est livré avec le logiciel Caffeine qui permet de simuler des appuis de touches toutes les minutes afin d'empêcher le pc qui sert à l'affichage de se mettre en veille. Pour l'installer il vous suffit de mettre le dossier le contenant dans un endroit sur (le programme est dans le même dossier que le .bat, il faut le laisser dans ce même dossier). Pour le démarrer automatiquement en même temps que l'ordinateur il faudra importer la tâche `caffeine.xml` dans le planificateur de tâches et mettre le déclencheur "A l'ouverture de la session". Voir [🤖Installation exécution auto](https://github.com/l3ochan/Affichagetravaux/wiki/Installation#installation-ex%C3%A9cution-auto) pour plus d'infos.
 
 ***
 
