@@ -40,6 +40,6 @@ Ce programme est livré avec le logiciel Caffeine qui permet de simuler des appu
 
 ### Installation Exécution auto
 
-Suivez la procédure décrite dans cette vidéo : https://youtu.be/sT-7s5POptY
+Suivez la procédure décrite dans cette vidéo : https://youtu.be/qrQjdiZ1oIQ
 
 Voilà, vous êtes prêt 🥳🥳
