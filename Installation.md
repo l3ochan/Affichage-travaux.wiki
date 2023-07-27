@@ -1,13 +1,13 @@
 Avant toute chose, Ce code est fourni tel quel et pourrait causer des domages sur votre document voire de la perte de données, assurez vous d'avoir éffecté une sauvegarde de vos données avant de commencer le processus d'installation.
 
 
-### Téléchargement
+### ⬇️Téléchargement
 
 Téléchargez le code à ce lien en cliquant [ici](https://github.com/l3ochan/Affichagetravaux/archive/refs/heads/main.zip) vous téléchargerez aussi le script de mise à jour ainsi que toutes les déclinaisons du code (feuille séparée ou feuille commune pour stockage/traitement données)
 
 ***
 
-### Installation Excel
+### 📒Installation Excel
 
 1. Décompressez le .7z contenu dans l'archive téléchargée. Le mot de passe est le même que celui pour retirer les protections sur les cellules de ce même document. Ouvrez ce fichier. 
 2. Copiez les données, la feuille de classeur Source affichage tout bâtiments doit être tenue a jour manuellement avec les mêmes données que Planning commun des travaux DDP
@@ -17,7 +17,7 @@ Le code de la feuille excel est désormais opérationnel.
 
 ***
 
-### Installation Bat
+### 💻Installation Bat
 Le fichier bat se situe dans .../Affichagetravaux/maj/UpdateAffichage
 1. Déplacez le dossier contenant le bat dans un endroit sûr sur le PC, il ne doit pas être modifié par un des utilisateurs. CE dossier contient en plus du .bat un exécutable qui est nécessaire à la mise a jour du document et qui doit rester dans le même dossier que le .bat
 2. Clic droit/Editer sur le fichier bat, assurez vous que le nom du fichier est correct à la ligne 7, et à la ligne 17
@@ -29,16 +29,16 @@ Il faut ensuite le chemin d'accès au fichier, ce sont les dossiers sur lesquels
 Exemple : `Documents partages/Reunion de coordination/Test Planning.xlsm`
 Vous mettez les deux à la suite et vous avez votre lien direct: `https://yourorganization.sharepoint.com/sites/yourSite/Documents partages/Reunion de coordination/Test Planning.xlsm`
 Testez le en le collant dans votre barre d'url, le fichier devrait se télécharger sans opération supplémentaire de votre part. Si ce n'est pas le cas, vérifiez votre lien. 
-Pour son exécution automatique, il faut importer la tâche `Maj planning.xml` dans le planificateur de tâches Windows. Voir rebrique [Installation Exécution auto](### Installation Exécution auto)
+Pour son exécution automatique, il faut importer la tâche `Maj planning.xml` dans le planificateur de tâches Windows. Voir rebrique [🤖Installation Exécution auto](### Installation Exécution auto)
 
 ***
-### Installation Caffeine
+### 🍵Installation Caffeine
 
-Ce programme est livré avec le logiciel Caffeine qui permet de simuler des appuis de touches toutes les minutes afin d'empêcher le pc qui sert à l'affichage de se mettre en veille. Pour l'installer il vous suffit de mettre le dossier le contenant dans un endroit sur (le programme est dans le même dossier que le .bat, il faut le laisser dans ce même dossier). Pour le démarrer automatiquement en même temps que l'ordinateur il faudra importer la tâche `caffeine.xml` dans le planificateur de tâches et mettre le déclencheur "A l'ouverture de la session". Voir [Installation exécution auto](### Installation Exécution auto) pour plus d'infos.
+Ce programme est livré avec le logiciel Caffeine qui permet de simuler des appuis de touches toutes les minutes afin d'empêcher le pc qui sert à l'affichage de se mettre en veille. Pour l'installer il vous suffit de mettre le dossier le contenant dans un endroit sur (le programme est dans le même dossier que le .bat, il faut le laisser dans ce même dossier). Pour le démarrer automatiquement en même temps que l'ordinateur il faudra importer la tâche `caffeine.xml` dans le planificateur de tâches et mettre le déclencheur "A l'ouverture de la session". Voir [🤖Installation exécution auto](### Installation Exécution auto) pour plus d'infos.
 
 ***
 
-### Installation Exécution auto
+### 🤖Installation Exécution auto
 
 Suivez la procédure décrite dans cette vidéo : https://youtu.be/qrQjdiZ1oIQ
 
