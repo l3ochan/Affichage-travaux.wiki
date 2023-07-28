@@ -21,7 +21,7 @@ Le code de la feuille excel est désormais opérationnel.
 ***
 
 ### 💻Installation Bat
-Le fichier bat se situe dans .../Affichagetravaux/maj/UpdateAffichage
+Le fichier bat se situe dans `.../Affichagetravaux/maj/UpdateAffichage`
 1. Déplacez le dossier contenant le bat dans un endroit sûr sur le PC, il ne doit pas être modifié par un des utilisateurs. CE dossier contient en plus du .bat un exécutable qui est nécessaire à la mise a jour du document et qui doit rester dans le même dossier que le .bat
 2. Clic droit/Editer sur le fichier bat, assurez vous que le nom du fichier est correct à la ligne 7, et à la ligne 17
 3. Assurez vous que le lien direct de téléchargement est correct ligne 9. 
