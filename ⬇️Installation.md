@@ -45,4 +45,20 @@ Ce programme est livré avec le logiciel Caffeine qui permet de simuler des appu
 
 Suivez la procédure décrite dans cette vidéo : https://youtu.be/qrQjdiZ1oIQ
 
+***
+
+### 🤖Quelques informations à propos d'Actiona
+
+Ce programme est fourni avec un exécutable `Automate_loginAndExcel.exe` ce programme effectue des actions clavier/souris sur l'affichage lorsque le document d'affichage à jour à été téléchargé (pour remettre le document d'affichage sur la carte). Néanmoins des modifications sur la position des clics pourrait s'avérer nécessaire. Par conséquent, je fournis aussi le fichier modifiable `Automate_loginAndExcel.ascr` qui peut être modifié avec le logiciel Actiona disponible en téléchargement [ici](https://www.jmgr.net/download/135/actiona-3.10.0-windows-64bit.7z). 
+Pour effectuer les modifications procédez comme ceci : 
+1. Téléchargez `Automate_loginAndExcel.ascr` et [actiona-3.10.0-windows-64bit.7z](https://www.jmgr.net/download/135/actiona-3.10.0-windows-64bit.7z) (même lien qu'au dessus) 
+2. Décompressez `actiona-3.10.0-windows-64bit.7z`et ouvrez `actiona.exe` sous `.../actiona-3.10.0-windows-64bit.7z/actiona.exe`
+3. Une fois le logiciel ouvert, allez à Fichier/Ouvrir script et allez chercher `Automate_loginAndExcel.ascr`
+4. Effectuez les modifications nécessaires
+5. Allez à Fichier/Exporter/Exécutable (SFX) et enregistrez le sous le nom `Automate_loginAndExcel.exe`
+6. Une boîte de dialogue s'ouvre, ne changez rien, cliquez simplement sur OK 
+7. Une fois l'exportation terminée, fermez actiona, vous pouvez enregistrer ou non vos modifications. 
+8. Remplacez `.../maj/UpdateAffichage/Automate_loginAndExcel.exe` par celui que vous venez d'exporter. 
+
+
 Voilà, vous êtes prêt 🥳🥳
