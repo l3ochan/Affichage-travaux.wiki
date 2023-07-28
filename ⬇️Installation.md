@@ -1,6 +1,8 @@
-⚠ Avant toute chose, Ce code est fourni tel quel et pourrait causer des dommages sur votre document voire de la perte de données, assurez vous d'avoir effectué une sauvegarde de vos données avant de commencer le processus d'installation. ⚠
+### ⚠Disclaimer
+Avant toute chose, Ce code est fourni tel quel et pourrait causer des dommages sur votre document voire de la perte de données, assurez vous d'avoir effectué une sauvegarde de vos données avant de commencer le processus d'installation. 
 Cela étant dit, passons à l'installation
 
+***
 
 ### ⬇️Téléchargement
 
